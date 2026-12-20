@@ -17,7 +17,7 @@ struct RouteSaine : Troncon { RouteSaine(int i) { id = i; type = TypeTroncon::Sa
 struct NidDePoule : Troncon { NidDePoule(int i) { id = i; type = TypeTroncon::Defoncee; } };
 struct BonusRoute : Troncon { BonusRoute(int i) { id = i; type = TypeTroncon::Bonus; } };
 
-class Course {
+class Race {
 public:
     int score = 0;
     int integriteMoto = 100;
