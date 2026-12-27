@@ -23,3 +23,8 @@
 - **Option B :** la logique recoit le temps ecoule (`dt`) de l'exterieur.
 - **Choix :** option B.
 - **Raison :** le test console peut rejouer 90 secondes en quelques millisecondes.
+## Semaine 4 : format de la sauvegarde
+- Problème : garder le meilleur score entre deux lancements.
+- Option A : des valeurs dans un ordre fixe.
+- Option B : une clé et une valeur par ligne.
+- Choix : option B. Parceque le fichier est lisible et on peut ajouter une donnée simplement sans casser la lecture.
