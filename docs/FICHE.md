@@ -11,4 +11,4 @@
 
 - **Defaite :** froler trois passants ou abimer trois commandes.
 
-- **Contrainte de conception tiree au sort :** le jeu dure 90 secondes
+- **Contrainte de conception tiree au sort :** la partie dure exactement 90 secondes
